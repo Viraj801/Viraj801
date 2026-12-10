@@ -1,326 +1,115 @@
-<div align="center">
+# Hi, I'm Viraj Singh Dangi 👋
 
-# 👋 Hi, I'm **Viraj Singh Dangi**
+**Software Engineer | .NET Full Stack Developer**
+C# · ASP.NET Core · Angular · React · SQL Server · Azure DevOps · AWS
 
-### 💻 Software Engineer | Full Stack .NET Developer | Cloud & API Enthusiast
-
-<p>
-  <b>Building scalable applications • Designing APIs • Solving real-world problems</b>
-</p>
-
-<p>
-  <a href="https://github.com/Viraj801">
-    <img src="https://img.shields.io/badge/GitHub-Viraj801-181717?style=for-the-badge&logo=github">
-  </a>
-  <a href="mailto:virajdangi801@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Contact%20Me-D14836?style=for-the-badge&logo=gmail&logoColor=white">
-  </a>
-  <a href="https://www.linkedin.com/in/viraj-singh-dangi-b77ab2210">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin">
-  </a>
-</p>
-
-<img src="https://komarev.com/ghpvc/?username=Viraj801&label=Profile%20Views&color=0e75b6&style=for-the-badge" />
-
-</div>
+📍 Bhopal, India · 📧 virajdangi801@gmail.com · 💼 [LinkedIn](https://www.linkedin.com/in/viraj-singh-dangi-b77ab2210/)
 
 ---
 
 ## 🧑‍💻 About Me
 
-I'm **Viraj Singh Dangi**, a passionate **Software Engineer and Full Stack .NET Developer** from India.
+I'm a full stack .NET engineer with **4+ years of experience** building enterprise software in **fintech** (credit and debit card processing) and **supply chain** (cloud inventory management).
 
-I enjoy designing and developing reliable, scalable and user-friendly applications using modern backend and frontend technologies.
-
-- 🔭 Currently working as a **.NET Developer**
-- 💼 **5+ years of professional software development experience**
-- 🚀 Experienced in **ASP.NET Core Web API & Full Stack Development**
-- 🏗️ Interested in **Microservices, Cloud, APIs & System Design**
-- ☁️ Experience with **Azure DevOps & AWS services**
-- 🗄️ Strong experience with **SQL Server & MySQL**
-- 🎯 Passionate about clean, maintainable and scalable code
-- 🌱 Continuously learning new technologies
-- ⚡ Fun fact: **I think I'm funny 😄**
+- 🔭 Currently a **.NET Developer at Quasar Digital Solutions**
+- 🏗️ Designed backend architecture for an enterprise key management platform
+- 🚀 Build REST APIs with ASP.NET Core and frontends with Angular and React
+- ☁️ Set up CI/CD in Azure DevOps and integrate AWS services
+- 🗄️ Strong with SQL Server and MySQL: stored procedures, triggers, views and query tuning
+- 🎯 Care about clean, maintainable code (SOLID, code reviews)
+- 💬 Open to .NET and full stack roles
 
 ---
 
-## 💼 Professional Experience
+## 💼 Experience
 
-### 🔹 .NET Developer — Quasar Digital Solutions
-**Bhopal, India | Mar 2024 – Present**
+### .NET Developer · Quasar Digital Solutions
+*Bhopal, India · Mar 2024 – Present*
+- Designed the backend architecture and built core features for **Qkey**, an enterprise key management platform that controls user logon on client devices
+- Integrated **AWS SNS and SES** for real-time alerts and emails
+- Built and maintained services for **DSI Cloud Inventory**: inbound, outbound, sales orders, purchase orders and shipments
+- Built features for the client's e-commerce platform in **React** and handled production support
+- Set up and maintained **CI/CD pipelines in Azure DevOps**
 
-Working on enterprise applications including **DSI Cloud Inventory** and **QKey**.
+### Associate Software Engineer · CoreCard Software
+*Bhopal, India · Jun 2023 – Feb 2024*
+- Built new features for **CoreCredit and CoreMoney**, card processing platforms for accounts, card activation, issuing, transactions, and spend and forex cards
+- Improved Angular screens for financial account management and card inventory
+- Managed the SQL Server database; wrote stored procedures, functions and triggers
+- Fixed production bugs and took part in code reviews
 
-**Responsibilities & Contributions**
-
-- Developed and maintained **ASP.NET Core Web APIs**
-- Designed backend architecture and implemented business logic
-- Developed new features and resolved production issues
-- Worked on **inventory, warehouse and item management**
-- Worked with **inbound, outbound, sales orders and purchase orders**
-- Integrated frontend applications using **React**
-- Implemented CI/CD using **Azure DevOps**
-- Worked with **AWS SNS, AWS SES and AWS S3**
-- Participated in production support and application maintenance
-
----
-
-### 🔹 Associate Software Engineer — CoreCard Software
-**Bhopal, India | Feb 2023 – Feb 2024**
-
-Worked on **CoreCredit & CoreMoney**, financial software platforms.
-
-- Developed features using **Angular & .NET**
-- Built and maintained REST APIs
-- Worked extensively with **SQL Server**
-- Fixed application bugs and production issues
-- Developed features for financial account and card inventory management
-- Collaborated with cross-functional teams
-- Participated in code reviews and testing
-
----
-
-### 🔹 Trainee Software Engineer — CoreCard Software
-**Bhopal, India | Jun 2022 – Feb 2023**
-
-- Worked on enterprise software development
-- Learned and implemented .NET and Angular technologies
-- Worked with databases and backend services
-- Assisted in application development and debugging
+### Software Engineering Trainee · CoreCard Software
+*Bhopal, India · Jun 2022 – Jun 2023*
+- Contributed bug fixes and features in C#, ASP.NET and Angular
+- Built **ABS**, an appointment booking system
 
 ---
 
 ## 🚀 Featured Projects
 
-### 📦 DSI Cloud Inventory
-
-A cloud-based inventory management platform designed to manage and optimize inventory across different stages of the supply chain.
-
-**Key Areas**
-
-- 📥 Inbound Management
-- 📤 Outbound Management
-- 🛒 Sales Orders
-- 📋 Purchase Orders
-- 📦 Shipments
-- 🏭 Warehouse Management
-- 📊 Inventory Tracking
-- 🔄 Merchandise Flow
-
-**Tech Stack**
-
-`C#` `ASP.NET Core Web API` `WCF` `React` `Azure DevOps` `MySQL`
-
----
-
-### 🔐 QKey — Key Management System
-
-A key management platform responsible for managing and controlling user login processes across enterprise client devices.
-
-**Highlights**
-
-- 🔑 Key management
-- 👤 User authentication
-- 🛡️ Security-focused backend services
-- ⚙️ Enterprise device management
-- 📡 API-based architecture
-
-**Tech Stack**
-
-`C#` `ASP.NET Core Web API` `AWS SNS` `AWS SES` `AWS S3` `MySQL`
-
----
-
-### 💳 CoreCredit & CoreMoney
-
-A financial platform supporting various operations related to credit and debit card management.
-
-**Features**
-
-- 💳 Credit & debit card management
-- 💰 Transaction processing
-- 👤 Account creation
-- 🔐 Card activation
-- 🆕 New card issuance
-- 💸 Spend card services
-- 💱 Forex card services
-
-**Tech Stack**
-
-`C#` `ASP.NET Core` `ASP.NET Web API` `WCF` `Angular` `TypeScript` `Bootstrap` `SQL Server`
-
----
-
-### 🏥 ABS — Appointment Booking System
-
-A healthcare appointment management system.
-
-**Features**
-
-- 👤 Patient registration
-- 🩺 Doctor search
-- 📅 Appointment scheduling
-- 🔄 Appointment updates
-- ⭐ Review & rating
-- 📱 Mobile compatibility
-- 🛠️ Admin dashboard
-
-**Tech Stack**
-
-`C#` `Entity Framework Core` `Angular` `HTML` `CSS` `TypeScript` `SQL Server`
+| Project | What it does | Tech |
+|---|---|---|
+| 🔐 **Qkey** | Enterprise key management: controls user logon on client devices | C#, ASP.NET Core Web API, MySQL, AWS SNS/SES, Azure DevOps |
+| 📦 **DSI Cloud Inventory** | Inventory across the supply chain: inbound, outbound, orders, shipments, warehouse | C#, ASP.NET Core Web API, WCF, React, MySQL, Azure DevOps |
+| 💳 **CoreCredit & CoreMoney** | Credit/debit card platform: accounts, activation, issuing, transactions, forex cards | C#, ASP.NET Core, WCF, LINQ, Angular, TypeScript, SQL Server |
+| 🏥 **ABS** | Doctor appointment booking with search, scheduling, reviews and admin dashboard | C#, EF Core, Angular, TypeScript, SQL Server |
 
 ---
 
 ## 🛠️ Tech Stack
 
-### 👨‍💻 Languages
+**Languages**
+![C#](https://img.shields.io/badge/C%23-512BD4?style=flat&logo=dotnet&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat&logo=databricks&logoColor=white)
 
-<p>
-  <img src="https://skillicons.dev/icons?i=cs,python,js,ts,html,css" />
-</p>
+**Backend**
+![.NET](https://img.shields.io/badge/ASP.NET%20Core-512BD4?style=flat&logo=dotnet&logoColor=white)
+![Web API](https://img.shields.io/badge/Web%20API-512BD4?style=flat&logo=dotnet&logoColor=white)
+![EF Core](https://img.shields.io/badge/EF%20Core-512BD4?style=flat&logo=dotnet&logoColor=white)
+![WCF](https://img.shields.io/badge/WCF-5C2D91?style=flat&logo=dotnet&logoColor=white)
+![LINQ](https://img.shields.io/badge/LINQ-5C2D91?style=flat&logo=dotnet&logoColor=white)
 
-### ⚙️ Backend
+**Frontend**
+![Angular](https://img.shields.io/badge/Angular-DD0031?style=flat&logo=angular&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white)
+![SCSS](https://img.shields.io/badge/SCSS-CC6699?style=flat&logo=sass&logoColor=white)
+![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=flat&logo=bootstrap&logoColor=white)
 
-<p>
-  <img src="https://skillicons.dev/icons?i=dotnet" />
-</p>
+**Databases**
+![SQL Server](https://img.shields.io/badge/SQL%20Server-CC2927?style=flat&logo=microsoftsqlserver&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white)
 
-`ASP.NET Core` `Web API` `WCF` `ASP.NET MVC`  
-`Entity Framework Core` `LINQ` `Microservices` `CQRS` `SOLID`
+**Cloud & DevOps**
+![Azure DevOps](https://img.shields.io/badge/Azure%20DevOps-0078D7?style=flat&logo=azuredevops&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS%20SNS%20%7C%20SES%20%7C%20S3-232F3E?style=flat&logo=amazonaws&logoColor=white)
+![IIS](https://img.shields.io/badge/IIS-0078D7?style=flat&logo=microsoft&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
 
-### 🎨 Frontend
+**Tools**
+![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)
+![Bitbucket](https://img.shields.io/badge/Bitbucket-0052CC?style=flat&logo=bitbucket&logoColor=white)
+![Jira](https://img.shields.io/badge/Jira-0052CC?style=flat&logo=jira&logoColor=white)
+![Visual Studio](https://img.shields.io/badge/Visual%20Studio-5C2D91?style=flat&logo=visualstudio&logoColor=white)
 
-<p>
-  <img src="https://skillicons.dev/icons?i=angular,react,bootstrap" />
-</p>
-
-`Angular` `React` `TypeScript` `JavaScript` `HTML5` `CSS3` `SCSS`
-
-### 🗄️ Databases
-
-<p>
-  <img src="https://skillicons.dev/icons?i=mysql,mssql" />
-</p>
-
-`SQL Server` `MySQL`
-
-**Database Experience**
-
-- Stored Procedures
-- Functions
-- Triggers
-- Views
-- Query Optimization
-- Database Design
-
-### ☁️ Cloud & DevOps
-
-<p>
-  <img src="https://skillicons.dev/icons?i=azure,aws,docker,git,github" />
-</p>
-
-`Azure DevOps` `CI/CD` `AWS SNS` `AWS SES` `AWS S3`  
-`Git` `GitHub` `GitLab` `Docker` `IIS`
+**Practices:** Microservices · SOLID · CQRS · REST APIs · CI/CD · Agile · Code Reviews
 
 ---
 
-## 🏗️ Architecture & Development
+## 📊 GitHub Stats
 
-```text
-                    ┌──────────────────────┐
-                    │      Frontend        │
-                    │ Angular / React      │
-                    └──────────┬───────────┘
-                               │
-                               ▼
-                    ┌──────────────────────┐
-                    │      REST APIs       │
-                    │    ASP.NET Core      │
-                    └──────────┬───────────┘
-                               │
-                 ┌─────────────┼─────────────┐
-                 ▼             ▼             ▼
-          ┌────────────┐ ┌────────────┐ ┌────────────┐
-          │ SQL Server │ │   MySQL    │ │    AWS     │
-          │            │ │            │ │ SNS / SES  │
-          └────────────┘ └────────────┘ └────────────┘
-                               │
-                               ▼
-                    ┌──────────────────────┐
-                    │    Azure DevOps      │
-                    │       CI / CD        │
-                    └──────────────────────┘
-```
+![Viraj's GitHub stats](https://github-readme-stats.vercel.app/api?username=Viraj801&show_icons=true&hide_border=true)
+![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Viraj801&layout=compact&hide_border=true)
 
 ---
 
-## 📊 GitHub Statistics
+## 📫 Let's Connect
 
-<div align="center">
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/viraj-singh-dangi-b77ab2210/)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:virajdangi801@gmail.com)
 
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=Viraj801&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
-
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Viraj801&layout=compact&theme=tokyonight&hide_border=true" />
-
-<br><br>
-
-<img src="https://streak-stats.demolab.com?user=Viraj801&theme=tokyonight&hide_border=true" />
-
-</div>
-
----
-
-## 📈 GitHub Activity
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Viraj801&theme=tokyo-night&hide_border=true" />
-
-</div>
-
----
-
-## 🌱 Currently Learning
-
-```text
-.NET 8+
-   │
-   ├── Advanced Web APIs
-   ├── Microservices
-   ├── System Design
-   ├── Cloud Architecture
-   ├── Distributed Systems
-   └── Performance Optimization
-```
-
----
-
-## 🤝 Let's Connect
-
-<div align="center">
-
-<a href="https://github.com/Viraj801">
-  <img src="https://img.shields.io/badge/GitHub-Viraj801-181717?style=for-the-badge&logo=github">
-</a>
-
-<a href="https://www.linkedin.com/in/viraj-singh-dangi-b77ab2210">
-  <img src="https://img.shields.io/badge/LinkedIn-Viraj%20Singh%20Dangi-0A66C2?style=for-the-badge&logo=linkedin">
-</a>
-
-<a href="mailto:virajdangi801@gmail.com">
-  <img src="https://img.shields.io/badge/Gmail-virajdangi801%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white">
-</a>
-
-</div>
-
----
-
-<div align="center">
-
-### 💙 Thanks for visiting my profile!
-
-**"Code. Learn. Build. Repeat." 🚀**
-
-⭐ Feel free to explore my repositories and connect with me!
-
-</div>
+Open to **.NET / Full Stack Developer** opportunities.
